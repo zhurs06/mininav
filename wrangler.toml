@@ -1,0 +1,18 @@
+name = "mininav"
+main = "src/worker.js"
+compatibility_date = "2026-12-14"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mininav-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+ADMIN_USER = "admin"
+# Set ADMIN_PASSWORD with: npx wrangler secret put ADMIN_PASSWORD

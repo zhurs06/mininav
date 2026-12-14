@@ -10,7 +10,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "mininav-db"
-database_id = "mininav-db"
+database_id = "05801898-5654-4719-a011-a3bd8080921c"
 migrations_dir = "migrations"
 
 [vars]
